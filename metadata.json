@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Global Product Price Finder",
+  "description": "An application to find the approximate price of a product in various world currencies, converted to Indian Rupees (INR), with price data provided by Gemini.",
+  "requestFramePermissions": []
+}
